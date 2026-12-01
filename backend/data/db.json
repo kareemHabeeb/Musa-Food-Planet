@@ -1,0 +1,938 @@
+{
+  "menuItems": [
+    {
+      "id": "food-spaghetti",
+      "name": "Stir Fried Spaghetti",
+      "category": "Main Meals",
+      "description": "Savory stir-fried spaghetti tossed with fresh peppers, onions, and signature spices.",
+      "image": "https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=600&q=80",
+      "price": 300,
+      "sizes": [],
+      "available": true,
+      "featured": true,
+      "prepTime": "10-15 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-jollof",
+      "name": "Jollof Rice",
+      "category": "Main Meals",
+      "description": "Classic smoky Nigerian party Jollof rice cooked in rich tomato and pepper sauce.",
+      "image": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=600&q=80",
+      "price": 400,
+      "sizes": [],
+      "available": true,
+      "featured": true,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-fried-rice",
+      "name": "Fried Rice",
+      "category": "Main Meals",
+      "description": "Aromatic Nigerian fried rice with mixed vegetables, sweet corn, and seasoning.",
+      "image": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=600&q=80",
+      "price": 400,
+      "sizes": [],
+      "available": true,
+      "featured": true,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-rice-beans",
+      "name": "Rice and Beans",
+      "category": "Main Meals",
+      "description": "Wholesome combination of tender white rice and well-cooked honey beans.",
+      "image": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=600&q=80",
+      "price": 400,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-yam-porridge",
+      "name": "Yam Porridge",
+      "category": "Main Meals",
+      "description": "Rich and creamy Asaro (yam pottage) simmered with palm oil and spices.",
+      "image": "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80",
+      "price": 500,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "15 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-special-rice",
+      "name": "Special Rice",
+      "category": "Main Meals",
+      "description": "Signature Musa’s Food Planet special rice loaded with extra flavor and garnish.",
+      "image": "https://images.unsplash.com/photo-1596560548464-f010549b84d7?auto=format&fit=crop&w=600&q=80",
+      "price": 800,
+      "sizes": [],
+      "available": true,
+      "featured": true,
+      "prepTime": "15 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-beans",
+      "name": "Beans",
+      "category": "Main Meals",
+      "description": "Soft, deliciously stewed honey beans cooked to perfection.",
+      "image": "https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=600&q=80",
+      "price": 500,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-hake-fish",
+      "name": "Hake Fish",
+      "category": "Protein",
+      "description": "Crispy fried hake fish seasoned with Nigerian spices. Choose your preferred size.",
+      "image": "https://images.unsplash.com/photo-1519708227418-c8fd9a32b7a2?auto=format&fit=crop&w=600&q=80",
+      "price": 2000,
+      "sizes": [
+        {
+          "label": "Small",
+          "price": 2000
+        },
+        {
+          "label": "Medium",
+          "price": 2500
+        },
+        {
+          "label": "Big",
+          "price": 3000
+        }
+      ],
+      "available": true,
+      "featured": false,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-fried-titus",
+      "name": "Fried Titus Fish",
+      "category": "Protein",
+      "description": "Golden-fried mackerel (Titus) fish, rich and flavorful.",
+      "image": "https://images.unsplash.com/photo-1534422298391-e4f8c172dddb?auto=format&fit=crop&w=600&q=80",
+      "price": 2000,
+      "sizes": [
+        {
+          "label": "Small",
+          "price": 2000
+        },
+        {
+          "label": "Medium",
+          "price": 2500
+        },
+        {
+          "label": "Large",
+          "price": 3000
+        }
+      ],
+      "available": true,
+      "featured": true,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-boiled-titus",
+      "name": "Boiled Titus Fish",
+      "category": "Protein",
+      "description": "Tender boiled Titus fish simmered in spiced pepper sauce.",
+      "image": "https://images.unsplash.com/photo-1580476262798-bddd9f4b7369?auto=format&fit=crop&w=600&q=80",
+      "price": 2000,
+      "sizes": [
+        {
+          "label": "Small",
+          "price": 2000
+        },
+        {
+          "label": "Medium",
+          "price": 2500
+        },
+        {
+          "label": "Large",
+          "price": 3000
+        }
+      ],
+      "available": true,
+      "featured": false,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-peppered-chicken",
+      "name": "Peppered Chicken",
+      "category": "Protein",
+      "description": "Juicy grilled or fried chicken coated in fiery, flavorful pepper sauce.",
+      "image": "https://images.unsplash.com/photo-1598515214211-89d3c73ae83b?auto=format&fit=crop&w=600&q=80",
+      "price": 2500,
+      "sizes": [
+        {
+          "label": "Small",
+          "price": 2500
+        },
+        {
+          "label": "Medium",
+          "price": 3000
+        },
+        {
+          "label": "Large",
+          "price": 4000
+        }
+      ],
+      "available": true,
+      "featured": true,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-peppered-turkey",
+      "name": "Peppered Turkey",
+      "category": "Protein",
+      "description": "Succulent turkey cuts glazed in spicy pepper sauce.",
+      "image": "https://images.unsplash.com/photo-1574484284002-952d92456975?auto=format&fit=crop&w=600&q=80",
+      "price": 2500,
+      "sizes": [
+        {
+          "label": "Small",
+          "price": 2500
+        },
+        {
+          "label": "Medium",
+          "price": 3000
+        },
+        {
+          "label": "Large",
+          "price": 4000
+        }
+      ],
+      "available": true,
+      "featured": true,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "Flyer shows ₦4,000 / ₦3,500 for Large — confirm in Admin.",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-goat-meat",
+      "name": "Goat Meat",
+      "category": "Protein",
+      "description": "Well-seasoned, tender goat meat.",
+      "image": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=600&q=80",
+      "price": 1000,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-beef",
+      "name": "Beef",
+      "category": "Protein",
+      "description": "Tender, spiced stewed beef cut.",
+      "image": "https://images.unsplash.com/photo-1529692236671-f1f6cf9683ba?auto=format&fit=crop&w=600&q=80",
+      "price": 200,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "5 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-ponmo",
+      "name": "Ponmo",
+      "category": "Protein",
+      "description": "Soft, flavorful cow skin simmered in peppered sauce.",
+      "image": "https://images.unsplash.com/photo-1555939594-58d7cb561ad1?auto=format&fit=crop&w=600&q=80",
+      "price": 200,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "5 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-assorted-meat",
+      "name": "Assorted Meat",
+      "category": "Protein",
+      "description": "Mix of tender beef, tripe, and offal in rich sauce.",
+      "image": "https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=600&q=80",
+      "price": 500,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "5 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-egg",
+      "name": "Egg",
+      "category": "Protein",
+      "description": "Boiled egg, great with rice, beans, or spaghetti.",
+      "image": "https://images.unsplash.com/photo-1582722872445-44dc5f7e3c8f?auto=format&fit=crop&w=600&q=80",
+      "price": 300,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "5 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-asun-sauce",
+      "name": "Asun Sauce",
+      "category": "Protein",
+      "description": "Spicy, smoky grilled goat meat (Asun) in habanero pepper sauce.",
+      "image": "https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?auto=format&fit=crop&w=600&q=80",
+      "price": 1000,
+      "sizes": [],
+      "available": true,
+      "featured": true,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-chicken-sausage",
+      "name": "Chicken Sausage",
+      "category": "Protein",
+      "description": "Savory grilled chicken sausage link.",
+      "image": "https://images.unsplash.com/photo-1541544741938-0af808871cc0?auto=format&fit=crop&w=600&q=80",
+      "price": 200,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "5 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-okro",
+      "name": "Okro Soup",
+      "category": "Soup",
+      "description": "Freshly prepared Nigerian okro soup. (Price placeholder — confirm in Admin).",
+      "image": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=600&q=80",
+      "price": 300,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "Placeholder price — flyer did not specify exact price.",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-egusi",
+      "name": "Egusi Soup",
+      "category": "Soup",
+      "description": "Rich melon seed soup cooked with leafy greens and spices. (Price placeholder — confirm in Admin).",
+      "image": "https://images.unsplash.com/photo-1547592180-85f173990554?auto=format&fit=crop&w=600&q=80",
+      "price": 300,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "Placeholder price — flyer did not specify exact price.",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-vegetable-soup",
+      "name": "Vegetable Soup",
+      "category": "Soup",
+      "description": "Nutritious Efo Riro / vegetable soup cooked with palm oil and spices.",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+      "price": 300,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "10 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-salad",
+      "name": "Salad",
+      "category": "Side Dish",
+      "description": "Fresh, crunchy coleslaw and vegetable salad.",
+      "image": "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?auto=format&fit=crop&w=600&q=80",
+      "price": 500,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "5 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-plantain",
+      "name": "Plantain",
+      "category": "Side Dish",
+      "description": "Sweet golden-fried ripe plantain (Dodo).",
+      "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=600&q=80",
+      "price": 500,
+      "sizes": [],
+      "available": true,
+      "featured": true,
+      "prepTime": "5 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-moimoi",
+      "name": "Moi-Moi",
+      "category": "Side Dish",
+      "description": "Steamed, savory bean pudding.",
+      "image": "https://images.unsplash.com/photo-1567620905732-2d1ec7ab7445?auto=format&fit=crop&w=600&q=80",
+      "price": 200,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "5 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-eba",
+      "name": "Eba",
+      "category": "Swallow",
+      "description": "Smoothly prepared garri swallow.",
+      "image": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=600&q=80",
+      "price": 200,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "5 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-semo",
+      "name": "Semo",
+      "category": "Swallow",
+      "description": "Soft and lump-free semovita swallow.",
+      "image": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=600&q=80",
+      "price": 200,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "5 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-rice-poundo",
+      "name": "Rice Poundo",
+      "category": "Swallow",
+      "description": "Smooth rice poundo swallow.",
+      "image": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=600&q=80",
+      "price": 300,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "5 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-fufu",
+      "name": "Fufu",
+      "category": "Swallow",
+      "description": "Freshly prepared cassava fufu.",
+      "image": "https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?auto=format&fit=crop&w=600&q=80",
+      "price": 200,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "5 mins",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-big-pack",
+      "name": "Big Pack",
+      "category": "Packs",
+      "description": "Large takeaway food container for full meals.",
+      "image": "https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&w=600&q=80",
+      "price": 300,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "1 min",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    },
+    {
+      "id": "food-small-pack",
+      "name": "Small Pack",
+      "category": "Packs",
+      "description": "Standard takeaway food container.",
+      "image": "https://images.unsplash.com/photo-1584269600464-37b1b58a9fe7?auto=format&fit=crop&w=600&q=80",
+      "price": 200,
+      "sizes": [],
+      "available": true,
+      "featured": false,
+      "prepTime": "1 min",
+      "stockQuantity": null,
+      "priceNote": "",
+      "createdAt": "2026-01-01T08:00:00Z",
+      "updatedAt": "2026-01-01T08:00:00Z"
+    }
+  ],
+  "categories": [
+    {
+      "id": "cat-main",
+      "name": "Main Meals",
+      "order": 1
+    },
+    {
+      "id": "cat-protein",
+      "name": "Protein",
+      "order": 2
+    },
+    {
+      "id": "cat-soup",
+      "name": "Soup",
+      "order": 3
+    },
+    {
+      "id": "cat-side",
+      "name": "Side Dish",
+      "order": 4
+    },
+    {
+      "id": "cat-swallow",
+      "name": "Swallow",
+      "order": 5
+    },
+    {
+      "id": "cat-packs",
+      "name": "Packs",
+      "order": 6
+    }
+  ],
+  "orders": [
+    {
+      "id": "ord-1796052774581-qhh0",
+      "orderReference": "MFP-1401F",
+      "studentId": null,
+      "customer": {
+        "name": "Rhema",
+        "phone": "07073997307",
+        "location": "Pickup at Musa’s Food Planet",
+        "directions": ""
+      },
+      "items": [
+        {
+          "foodId": "food-spaghetti",
+          "name": "Stir Fried Spaghetti",
+          "category": "Main Meals",
+          "size": null,
+          "quantity": 2,
+          "unitPrice": 300,
+          "subtotal": 600
+        },
+        {
+          "foodId": "food-moimoi",
+          "name": "Moi-Moi",
+          "category": "Side Dish",
+          "size": null,
+          "quantity": 2,
+          "unitPrice": 200,
+          "subtotal": 400
+        },
+        {
+          "foodId": "food-plantain",
+          "name": "Plantain",
+          "category": "Side Dish",
+          "size": null,
+          "quantity": 1,
+          "unitPrice": 500,
+          "subtotal": 500
+        }
+      ],
+      "subtotal": 1500,
+      "deliveryFee": 0,
+      "total": 1500,
+      "fulfilmentMethod": "pickup",
+      "paymentMethod": "Online (Demo)",
+      "paymentStatus": "Paid (Demo)",
+      "orderStatus": "Completed",
+      "statusHistory": [
+        {
+          "previousStatus": null,
+          "newStatus": "Order Placed",
+          "timestamp": "2026-11-30T15:32:54.577Z",
+          "note": "Order submitted by customer"
+        },
+        {
+          "previousStatus": "Order Placed",
+          "newStatus": "Order Confirmed",
+          "timestamp": "2026-11-30T15:33:56.191Z",
+          "note": "Status updated to Order Confirmed"
+        },
+        {
+          "previousStatus": "Order Confirmed",
+          "newStatus": "Preparing",
+          "timestamp": "2026-11-30T15:34:16.582Z",
+          "note": "Status updated to Preparing"
+        },
+        {
+          "previousStatus": "Preparing",
+          "newStatus": "Ready for Pickup",
+          "timestamp": "2026-11-30T15:34:26.361Z",
+          "note": "Status updated to Ready for Pickup"
+        },
+        {
+          "previousStatus": "Ready for Pickup",
+          "newStatus": "Completed",
+          "timestamp": "2026-11-30T15:34:46.645Z",
+          "note": "Status updated to Completed"
+        }
+      ],
+      "createdAt": "2026-11-30T15:32:54.577Z",
+      "updatedAt": "2026-11-30T15:34:46.645Z"
+    },
+    {
+      "id": "ord-1795883224698-xkoz",
+      "orderReference": "MFP-8967A",
+      "studentId": "stu-1795883100973",
+      "customer": {
+        "name": "brother",
+        "phone": "08036913742",
+        "location": "Pickup at Musa’s Food Planet",
+        "directions": ""
+      },
+      "items": [
+        {
+          "foodId": "food-rice-beans",
+          "name": "Rice and Beans",
+          "category": "Main Meals",
+          "size": null,
+          "quantity": 3,
+          "unitPrice": 400,
+          "subtotal": 1200
+        },
+        {
+          "foodId": "food-beef",
+          "name": "Beef",
+          "category": "Protein",
+          "size": null,
+          "quantity": 2,
+          "unitPrice": 200,
+          "subtotal": 400
+        },
+        {
+          "foodId": "food-ponmo",
+          "name": "Ponmo",
+          "category": "Protein",
+          "size": null,
+          "quantity": 2,
+          "unitPrice": 200,
+          "subtotal": 400
+        },
+        {
+          "foodId": "food-egg",
+          "name": "Egg",
+          "category": "Protein",
+          "size": null,
+          "quantity": 4,
+          "unitPrice": 300,
+          "subtotal": 1200
+        },
+        {
+          "foodId": "food-chicken-sausage",
+          "name": "Chicken Sausage",
+          "category": "Protein",
+          "size": null,
+          "quantity": 1,
+          "unitPrice": 200,
+          "subtotal": 200
+        }
+      ],
+      "subtotal": 3400,
+      "deliveryFee": 0,
+      "total": 3400,
+      "fulfilmentMethod": "pickup",
+      "paymentMethod": "Cash on Pickup",
+      "paymentStatus": "Paid",
+      "orderStatus": "Completed",
+      "statusHistory": [
+        {
+          "previousStatus": null,
+          "newStatus": "Order Placed",
+          "timestamp": "2026-11-28T16:27:04.698Z",
+          "note": "Order submitted by customer"
+        },
+        {
+          "previousStatus": "Order Placed",
+          "newStatus": "Order Confirmed",
+          "timestamp": "2026-11-28T16:27:41.483Z",
+          "note": "Status updated to Order Confirmed"
+        },
+        {
+          "previousStatus": "Order Confirmed",
+          "newStatus": "Preparing",
+          "timestamp": "2026-11-28T16:27:50.027Z",
+          "note": "Status updated to Preparing"
+        },
+        {
+          "previousStatus": "Preparing",
+          "newStatus": "Ready for Pickup",
+          "timestamp": "2026-11-28T16:27:59.375Z",
+          "note": "Status updated to Ready for Pickup"
+        },
+        {
+          "previousStatus": "Ready for Pickup",
+          "newStatus": "Completed",
+          "timestamp": "2026-11-28T16:28:18.815Z",
+          "note": "Status updated to Completed"
+        }
+      ],
+      "createdAt": "2026-11-28T16:27:04.698Z",
+      "updatedAt": "2026-11-28T16:28:31.879Z"
+    },
+    {
+      "id": "ord-1795879126273-lrhf",
+      "orderReference": "MFP-6829R",
+      "studentId": "stu-1795878975427",
+      "customer": {
+        "name": "Kareem Habeeb",
+        "phone": "07085218422",
+        "location": "Pickup at Musa’s Food Planet",
+        "directions": ""
+      },
+      "items": [
+        {
+          "foodId": "food-spaghetti",
+          "name": "Stir Fried Spaghetti",
+          "category": "Main Meals",
+          "size": null,
+          "quantity": 2,
+          "unitPrice": 300,
+          "subtotal": 600
+        }
+      ],
+      "subtotal": 600,
+      "deliveryFee": 0,
+      "total": 600,
+      "fulfilmentMethod": "pickup",
+      "paymentMethod": "Online (Demo)",
+      "paymentStatus": "Paid (Demo)",
+      "orderStatus": "Completed",
+      "statusHistory": [
+        {
+          "previousStatus": null,
+          "newStatus": "Order Placed",
+          "timestamp": "2026-11-28T15:18:46.273Z",
+          "note": "Order submitted by customer"
+        },
+        {
+          "previousStatus": "Order Placed",
+          "newStatus": "Order Confirmed",
+          "timestamp": "2026-11-28T15:20:14.288Z",
+          "note": "Status updated to Order Confirmed"
+        },
+        {
+          "previousStatus": "Order Confirmed",
+          "newStatus": "Preparing",
+          "timestamp": "2026-11-28T15:20:29.413Z",
+          "note": "Status updated to Preparing"
+        },
+        {
+          "previousStatus": "Preparing",
+          "newStatus": "Ready for Pickup",
+          "timestamp": "2026-11-28T15:20:49.574Z",
+          "note": "Status updated to Ready for Pickup"
+        },
+        {
+          "previousStatus": "Ready for Pickup",
+          "newStatus": "Completed",
+          "timestamp": "2026-11-28T15:20:58.583Z",
+          "note": "Status updated to Completed"
+        }
+      ],
+      "createdAt": "2026-11-28T15:18:46.273Z",
+      "updatedAt": "2026-11-28T15:20:58.583Z"
+    }
+  ],
+  "payments": [
+    {
+      "id": "pay-1796052774581",
+      "paymentReference": "DEMO-PAY-774581-689",
+      "orderId": "ord-1796052774581-qhh0",
+      "orderReference": "MFP-1401F",
+      "paymentMethod": "Online (Demo)",
+      "amount": 1500,
+      "status": "Paid (Demo)",
+      "isSimulated": true,
+      "createdAt": "2026-11-30T15:32:54.577Z",
+      "confirmedAt": "2026-11-30T15:32:54.577Z"
+    },
+    {
+      "id": "pay-1795883224698",
+      "paymentReference": "CASH-MFP-8967A",
+      "orderId": "ord-1795883224698-xkoz",
+      "orderReference": "MFP-8967A",
+      "paymentMethod": "Cash on Pickup",
+      "amount": 3400,
+      "status": "Paid",
+      "isSimulated": false,
+      "createdAt": "2026-11-28T16:27:04.698Z",
+      "confirmedAt": "2026-11-28T16:28:31.879Z"
+    },
+    {
+      "id": "pay-1795879126273",
+      "paymentReference": "DEMO-PAY-126273-574",
+      "orderId": "ord-1795879126273-lrhf",
+      "orderReference": "MFP-6829R",
+      "paymentMethod": "Online (Demo)",
+      "amount": 600,
+      "status": "Paid (Demo)",
+      "isSimulated": true,
+      "createdAt": "2026-11-28T15:18:46.273Z",
+      "confirmedAt": "2026-11-28T15:18:46.273Z"
+    }
+  ],
+  "students": [
+    {
+      "id": "stu-1795878240735",
+      "name": "kareem habeeb",
+      "phone": "09012345678",
+      "password": "Kareem123@",
+      "location": "New building",
+      "createdAt": "2026-11-28T15:04:00.736Z"
+    },
+    {
+      "id": "stu-1795878975427",
+      "name": "Kareem Habeeb",
+      "phone": "07085218422",
+      "password": "Kareem123@",
+      "location": "New Building",
+      "createdAt": "2026-11-28T15:16:15.427Z"
+    },
+    {
+      "id": "stu-1795883100973",
+      "name": "brother",
+      "phone": "08036913742",
+      "password": "Kareem123@",
+      "location": "Akata Hostel",
+      "createdAt": "2026-11-28T16:25:00.976Z"
+    },
+    {
+      "id": "stu-1796053000714",
+      "name": "rhema",
+      "phone": "07073997307",
+      "password": "Kareem123\"",
+      "location": "food tech room 3",
+      "createdAt": "2026-11-30T15:36:40.715Z"
+    }
+  ],
+  "settings": {
+    "businessName": "MUSA'S FOOD PLANET",
+    "slogan": "Let your mouth do the judgement.",
+    "tagline": "Freshly Made, Deliciously Yours.",
+    "phones": [
+      "07060448689",
+      "07063010957"
+    ],
+    "location": "School Premises Campus Food Court",
+    "openingTime": "08:00",
+    "closingTime": "20:00",
+    "operatingDays": [
+      "Monday",
+      "Tuesday",
+      "Wednesday",
+      "Thursday",
+      "Friday",
+      "Saturday"
+    ],
+    "isTemporarilyClosed": false,
+    "closureReason": "",
+    "deliveryEnabled": true,
+    "deliveryFee": 200
+  }
+}
