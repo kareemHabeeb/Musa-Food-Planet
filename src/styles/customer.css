@@ -429,4 +429,87 @@
   .header-nav-label {
     display: none;
   }
+
+  .menu-header {
+    padding: 12px 0 14px;
+  }
+
+  .brand-logo {
+    width: 38px;
+    height: 38px;
+    font-size: 1.05rem;
+  }
+
+  .brand-title {
+    font-size: 1rem;
+  }
+
+  .brand-slogan {
+    font-size: 0.72rem;
+  }
+
+  .header-nav-link {
+    padding: 7px 10px;
+  }
+
+  .cart-trigger-btn {
+    padding: 7px 12px;
+    font-size: 0.82rem;
+  }
+
+  .status-bar {
+    font-size: 0.76rem;
+    padding: 7px 10px;
+  }
+
+  .food-grid {
+    grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+    gap: 12px;
+    padding: 10px 0 96px;
+  }
+
+  .food-img-wrap {
+    height: 135px;
+  }
+
+  .food-body {
+    padding: 10px;
+  }
+
+  .food-name {
+    font-size: 0.95rem;
+  }
+
+  .food-desc {
+    font-size: 0.78rem;
+    margin-bottom: 8px;
+  }
+
+  .food-price {
+    font-size: 0.96rem;
+  }
+
+  .modal-card {
+    padding: 16px;
+  }
+
+  .drawer-panel {
+    max-width: 100%;
+  }
+
+  .drawer-header,
+  .drawer-body,
+  .drawer-footer {
+    padding: 14px;
+  }
+}
+
+@media (max-width: 380px) {
+  .food-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .menu-header-top {
+    flex-wrap: wrap;
+  }
 }

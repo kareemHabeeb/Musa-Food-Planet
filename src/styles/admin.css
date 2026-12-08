@@ -119,6 +119,32 @@
   .admin-nav {
     flex-direction: row;
     overflow-x: auto;
+    white-space: nowrap;
+    padding-bottom: 4px;
+  }
+  .admin-main {
+    padding: 14px;
+  }
+  .stat-grid {
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .stat-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+  .stat-value {
+    font-size: 1.2rem;
+  }
+  .data-table th,
+  .data-table td {
+    padding: 8px 10px;
+    font-size: 0.8rem;
+  }
+}
+    overflow-x: auto;
   }
   .admin-main {
     padding: 16px;
